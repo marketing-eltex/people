@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>People Space — Eltex</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: #3f45f0;
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,0.11) 1.5px, transparent 1.5px),
+        linear-gradient(150deg, #4349FF 0%, #3a7bff 100%);
+      background-size: 22px 22px, 100% 100%;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .logo {
+      height: 28px;
+      width: auto;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-family: 'Rethink Sans', sans-serif;
+      font-size: clamp(36px, 7vw, 64px);
+      font-weight: 700;
+      line-height: 1.1;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    h1 .gold { color: #EDC645; }
+
+    p {
+      font-size: clamp(15px, 2vw, 17px);
+      color: rgba(255,255,255,0.72);
+      font-weight: 300;
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      padding: 13px 26px;
+      border-radius: 99px;
+      transition: opacity 0.15s, transform 0.1s;
+      min-height: 48px;
+      touch-action: manipulation;
+    }
+
+    a.btn:hover { opacity: 0.88; }
+    a.btn:active { transform: scale(0.98); }
+
+    .btn-solid {
+      background: #fff;
+      color: #4349FF;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.40);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.65);
+    }
+
+    @media (max-width: 480px) {
+      .buttons { flex-direction: column; align-items: center; }
+      a.btn { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <img
+    src="/logo-negative.png"
+    alt="Eltex"
+    class="logo"
+  />
+
+  <h1>People <span class="gold">Space.</span></h1>
+  <p>El espacio interno del equipo Eltex.</p>
+
+  <div class="buttons">
+    <a href="/buzon-propuestas" class="btn btn-outline">Buzón de propuestas</a>
+    <a href="/recomienda-talento" class="btn btn-outline">Recomienda Talento</a>
+    <a href="https://energiaclub.eltex.es" class="btn btn-outline">Energía Club</a>
+  </div>
+
+</body>
+</html>
